@@ -22,11 +22,3 @@ Proyecto sencillo de Java (Spring Boot) para practicar clases, objetos, herencia
    En un IDE basta con ejecutar la clase `DemoRunner`.
 
 Al correr la demo verás, por ejemplo, los empleados registrados, las cuentas con sus saldos, los intereses calculados y el cierre de una cuenta. Esa salida en consola es la que puedes capturar en una imagen para la evidencia.
-
-## ¿Qué entregar al instructor?
-- Carpeta con los archivos `.java` (ya incluidos en `src/main/java`).
-- Imagen o captura de pantalla mostrando la consola después de compilar y ejecutar `DemoRunner` (los pasos de arriba). Si tu profesor pide los ejercicios por separado, puedes comentar partes del demo y correrlas una a una, pero normalmente basta con la salida completa de la demo.
-
-## Notas
-- El `pom.xml` está configurado para Java 21. Si tienes otra versión, cambia `<java.version>` o usa un JDK compatible.
-- Si quieres ampliar el trabajo, puedes agregar pruebas, endpoints REST o persistencia, pero no es obligatorio para la evidencia actual.
